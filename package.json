@@ -1,0 +1,21 @@
+{
+  "name": "hw4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@dennisk2025/random-dog-image": "^1.0.0",
+    "cat-facts": "^1.0.2",
+    "dog-facts": "^1.0.3",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "pet-breed-names": "^1.0.2"
+  }
+}

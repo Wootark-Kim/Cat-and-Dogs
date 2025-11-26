@@ -1,0 +1,59 @@
+header{
+    text-align: center;
+}
+
+body {
+    background-color: #84CEF0;
+    text-align: center; 
+
+}
+
+nav a {
+	display: inline-block;
+	height: 40px;
+	padding: 15px;
+	padding-bottom:4px;
+	font-size: 1.3em;
+	text-decoration: none;
+	color: black;
+	margin: 10px;
+	background-color: #FFBFE0;
+	border: 1px solid #3B3B3B;
+	border-radius: 10px;
+}
+
+footer {
+    background-color: #450101;
+	font-size: 0.7em;
+	color: orange;
+
+}
+
+#logo{
+    border: 2px solid orange;
+	border-radius: 15px;
+	width: 120px;
+	height: auto;
+}
+
+#catFact{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: beige;
+	padding: 10px 10px;
+	width: 100%;
+	position: absolute;
+	text-align: center;
+}
+
+#dogFact{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: beige;
+	padding: 10px 10px;
+	width: 100%;
+	position: absolute;
+	text-align: center;
+}
